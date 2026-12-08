@@ -10,7 +10,7 @@ The system extracts resume content, matches it against job requirements, compute
 - Resume ingestion using PDF text extraction with OCR fallback
 - Text cleaning and normalization
 - Skill-based matching using employer-provided skills
-- Semantic similarity using TF-IDF
+- Semantic similarity
 - Explainable scoring (skill score + semantic score)
 - Automatic shortlisting logic
 - Privacy-first design (only shortlisted resumes are stored)
